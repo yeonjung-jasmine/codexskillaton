@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM 인사이트 브리핑"
+  short_description: "미리보기 기반 PM 인사이트 브리핑 워크플로"
+  default_prompt: "Use $my-workflow-skill to create a Korean PM briefing with recommendation reasons and action items."

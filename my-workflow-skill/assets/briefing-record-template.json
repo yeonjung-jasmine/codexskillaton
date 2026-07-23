@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "reportDate": "YYYY-MM-DD",
+  "runType": "daily",
+  "sourceBasis": "email_preview",
+  "pmInsights": [
+    {
+      "title": "예시 PM 인사이트",
+      "summaryLines": ["미리보기에서 확인한 신호를 요약한다."],
+      "recommendationReason": "PM 업무와 연결되는 이유를 한 문장으로 쓴다.",
+      "actionItem": "10~20분 안에 시작할 행동을 쓴다.",
+      "sourceUrl": "https://example.com/article"
+    }
+  ],
+  "trendTopics": []
+}

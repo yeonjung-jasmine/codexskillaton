@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-mail-001",
+    "receivedAt": "2026-07-24T07:20:00+09:00",
+    "title": "Designing onboarding for first-value moments",
+    "snippet": "A short preview about reducing the time until a new user experiences value.",
+    "sourceUrl": "https://example.com/onboarding-preview"
+  },
+  {
+    "id": "demo-mail-002",
+    "receivedAt": "2026-07-24T07:35:00+09:00",
+    "title": "AI product teams need clearer quality signals",
+    "snippet": "A preview discussing quality criteria for AI-assisted product experiences.",
+    "sourceUrl": "https://example.com/ai-quality-preview"
+  },
+  {
+    "id": "demo-mail-003",
+    "receivedAt": "2026-07-24T07:50:00+09:00",
+    "title": "Experiment design for clearer activation metrics",
+    "snippet": "A preview about defining activation before comparing onboarding changes.",
+    "sourceUrl": "https://example.com/activation-preview"
+  },
+  {
+    "id": "demo-mail-004",
+    "receivedAt": "2026-07-24T08:05:00+09:00",
+    "title": "How assistants change support expectations",
+    "snippet": "A preview about how AI assistance may reset response-time expectations.",
+    "sourceUrl": "https://example.com/assistant-expectations-preview"
+  }
+]
